@@ -12,7 +12,7 @@ import os
 import sys
 from langchain_community.document_loaders import DirectoryLoader, TextLoader
 from langchain_text_splitters import RecursiveCharacterTextSplitter
-from langchain_huggingface import HuggingFaceEmbeddings
+from langchain_community.embeddings.fastembed import FastEmbedEmbeddings
 from langchain_chroma import Chroma
 
 # Configuration
@@ -20,7 +20,7 @@ DATA_DIR = "./data"
 CHROMA_DIR = "./chroma_db"
 CHUNK_SIZE = 400
 CHUNK_OVERLAP = 50
-EMBEDDING_MODEL = "sentence-transformers/all-MiniLM-L6-v2"
+EMBEDDING_MODEL = "BAAI/bge-small-en-v1.5"
 
 
 def main():
@@ -62,11 +62,7 @@ def main():
 
     # Step 3: Initialize embeddings
     print(f"[3/4] Loading embedding model: {EMBEDDING_MODEL}...")
-    embeddings = HuggingFaceEmbeddings(
-        model_name=EMBEDDING_MODEL,
-        model_kwargs={"device": "cpu"},
-        encode_kwargs={"normalize_embeddings": True},
-    )
+    embeddings = FastEmbedEmbeddings(model_name=EMBEDDING_MODEL)
     print("  Embedding model loaded successfully")
 
     # Step 4: Create and persist ChromaDB

@@ -13,7 +13,7 @@ from dotenv import load_dotenv
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
-from langchain_huggingface import HuggingFaceEmbeddings
+from langchain_community.embeddings.fastembed import FastEmbedEmbeddings
 from langchain_chroma import Chroma
 from langchain_groq import ChatGroq
 from langchain_core.prompts import ChatPromptTemplate
@@ -25,7 +25,7 @@ load_dotenv()
 
 # Configuration
 CHROMA_DIR = "./chroma_db"
-EMBEDDING_MODEL = "sentence-transformers/all-MiniLM-L6-v2"
+EMBEDDING_MODEL = "BAAI/bge-small-en-v1.5"
 GROQ_MODEL = "llama-3.1-8b-instant"
 RETRIEVER_K = 4
 
@@ -59,11 +59,7 @@ prompt = ChatPromptTemplate.from_messages([
 ])
 
 print("Loading embedding model...")
-embeddings = HuggingFaceEmbeddings(
-    model_name=EMBEDDING_MODEL,
-    model_kwargs={"device": "cpu"},
-    encode_kwargs={"normalize_embeddings": True},
-)
+embeddings = FastEmbedEmbeddings(model_name=EMBEDDING_MODEL)
 
 print("Loading ChromaDB vector store...")
 if not os.path.exists(CHROMA_DIR):
