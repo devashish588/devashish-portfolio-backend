@@ -1,0 +1,53 @@
+DEVASHISH BOSE — RESUME
+
+Name: Devashish Bose
+Title: Software Developer | Full Stack Engineer | Python | JavaScript | React | Node.js
+Email: bosedevashish7@gmail.com
+Phone: (+91) 910264397
+Location: India, Open to Relocation
+GitHub: https://github.com/devashish588
+LinkedIn: https://linkedin.com/in/devashish-bose
+Portfolio: https://devashishbose.netlify.app
+
+PROFESSIONAL SUMMARY:
+Full-stack engineer whose experience has progressed from data analysis to production web platforms to, most recently, LLM post-training at Ethara AI — pairing hands-on system-building with model evaluation and improvement. Builds end-to-end, from role-based platforms and RAG pipelines (React, Node.js, FastAPI, PostgreSQL) to autonomous multi-agent systems, with a consistent focus on measurable, production-ready results.
+
+EDUCATION:
+Degree: B.Tech in Internet of Things (IoT)
+Institution: Madhav Institute of Technology and Science (MITS), Gwalior
+Duration: 2022 — 2026
+CGPA: 7.5
+
+WORK EXPERIENCE:
+
+1. Ethara AI — LLM Post-Training Intern (March 2026 – May 2026, Remote)
+Type: AI Engineering / LLM Post-Training
+- Evaluated 100+ LLM prompts daily across RLHF and SFT pipelines, diagnosing recurring failure modes in instruction-following, hallucination, and constraint adherence — insights that directly shaped dataset curation priorities.
+Technologies used: RLHF, SFT, LLMs, Prompt Engineering, AI Evaluation
+
+2. Bluestock Fintech — Full Stack Developer Intern (January 2026 – March 2026, Remote)
+Type: Full Stack Development
+- Shipped Taskerzz end-to-end — JWT authentication, RBAC for Admin/Tasker separation, task assignment, deadline tracking, and an overdue-monitoring dashboard — deployed live at taskerzzz-production.up.railway.app.
+Technologies used: React, Vite, Tailwind CSS, Node.js, Express.js, PostgreSQL, Prisma, JWT
+
+3. Elevate Labs — Data Analyst Intern (June 2025 – July 2025, Remote)
+Type: Data Analytics
+- Processed large-scale datasets with Python (Pandas, NumPy) to extract actionable business insights and built Power BI dashboards for stakeholder KPI tracking — recognized as Best Performer of the internship cohort.
+Technologies used: Python, Pandas, NumPy, Power BI, SQL, Excel, Data Visualization
+
+TECHNICAL SKILLS:
+
+Languages: Python, JavaScript (ES6+), SQL, C++, Bash, R
+Frontend: React, Vite, Tailwind CSS, HTML5, CSS3, Bootstrap
+Backend & APIs: Node.js, FastAPI, Flask, Django, Express.js, REST APIs
+Databases: PostgreSQL, MySQL, MongoDB, ChromaDB, FAISS
+AI/ML & LLM: LangChain, LangGraph, HuggingFace, RAG, RLHF/SFT, Pandas, NumPy, Scikit-Learn
+DevOps & Tools: Git, Docker, Railway, Vercel, Netlify, Streamlit, Jupyter
+
+CERTIFICATIONS:
+- Oracle Agentic AI Foundations Associate — Oracle University (June 2026)
+- AWS Cloud Practitioner Essentials — AWS Skill Builder (June 2026)
+- GitHub Foundations Certification — GitHub Education (June 2026)
+
+CONTACT INFORMATION:
+If you want to reach Devashish directly, email him at bosedevashish7@gmail.com or connect on LinkedIn at linkedin.com/in/devashish-bose. He is open to relocation and available for full-time roles.

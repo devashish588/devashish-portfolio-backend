@@ -1,0 +1,75 @@
+DEVASHISH BOSE — PROJECTS
+
+Devashish has built production-grade systems spanning AI engineering, full-stack development, and data science — each solving real-world problems with scalable architecture. He builds end-to-end, from role-based platforms and RAG pipelines to autonomous multi-agent systems.
+
+PROJECT 1: APPLYR — AI JOB APPLICATION AGENT (2026)
+Category: AI Engineering / Multi-Agent Systems
+Description: Applyr is a 5-agent autonomous job application pipeline built using LangGraph with Groq and Llama-4. It automates the entire job application process end-to-end — from job search to cold email drafting.
+Tech Stack: LangGraph, Groq, Llama-4, Flask, PostgreSQL, Tavily, Resend, Gmail OAuth, Server-Sent Events (SSE)
+Architecture: Built a 5-agent autonomous LangGraph pipeline powered by Groq/Llama-4 for end-to-end job automation. The pipeline includes: web search via Tavily for job discovery, 6-level resume parsing for extracting skills and experience, JD fit scoring to match candidates against job descriptions, cover letter generation customized per job, and cold email drafting with a hard confidence gate (applications with less than 70% match are blocked).
+Frontend: Shipped a real-time Flask dashboard with Server-Sent Events (SSE) for live pipeline updates, drag-and-drop JD upload, dual email provider support (Resend + Gmail OAuth), and live pipeline health diagnostics.
+Key Achievement: The hard confidence gate at 70% ensures only high-quality applications are sent, preventing spam and maintaining professional standards.
+GitHub: https://github.com/devashish588/Applyr
+
+PROJECT 2: TASKERZZZ — ROLE-BASED COLLABORATION PLATFORM (2026)
+Category: Full Stack Development
+Description: Taskerzzz is a full-stack role-based collaboration platform with Admin/Tasker separation, built with a production-grade architecture. Features JWT authentication, RBAC (Role-Based Access Control), CRUD APIs for project/task management, deadline tracking, and overdue monitoring.
+Tech Stack: React, Vite, Tailwind CSS, Node.js, Express.js, PostgreSQL, Prisma ORM, JWT
+Architecture Highlights: Built a full-stack role-based collaboration platform with Admin/Tasker separation. Implemented JWT auth with RBAC for secure role-based access. Designed CRUD APIs for project and task management. Built deadline tracking and overdue monitoring features. Designed a normalized PostgreSQL schema using Prisma ORM for users, projects, and tasks. Created a centralized dashboard with real-time productivity visibility.
+Impact: Deployed live at taskerzzz-production.up.railway.app with production-grade authentication and role-based access control.
+Technologies: React, Vite, Tailwind CSS, Node.js, Express.js, PostgreSQL, Prisma, JWT
+GitHub: https://github.com/devashish588/Taskerzzz
+Live Demo: https://taskerzzz-production.up.railway.app/
+
+PROJECT 3: RAG DOCUMENT SEARCH ENGINE (2024)
+Category: AI Engineering
+Description: A production-grade RAG-powered document search system enabling semantic retrieval across document collections. Built with a modular pipeline architecture supporting multi-model orchestration, vector database workflows, and sub-200ms search latency.
+Tech Stack: FastAPI, LangChain, HuggingFace Transformers, ChromaDB, Streamlit, Pydantic
+Architecture Highlights: Modular RAG pipeline with LangChain orchestration. HuggingFace Transformers embedding models for vector generation. ChromaDB for efficient vector storage and retrieval. FastAPI backend with async document ingestion. Pydantic validation for data integrity.
+Engineering Challenges: Optimizing vector search latency below 200ms at scale. Building a document ingestion pipeline handling 50+ docs/min. Multi-model orchestration for context-aware retrieval.
+Impact Metrics: Less than 200ms search latency, 50+ docs/min ingested, semantic search quality.
+GitHub: https://github.com/devashish588/AI_Document_Search
+
+PROJECT 4: CUSTOMER SEGMENTATION SYSTEM
+Category: Data Science
+Description: An end-to-end customer analytics platform processing 500K+ transactions to identify customer segments, predict churn, and surface revenue opportunities worth 8.9 million rupees. Combines RFM analysis with K-Means clustering for actionable business intelligence.
+Tech Stack: Django, Scikit-Learn, K-Means, RFM Analysis, Pandas
+Architecture Highlights: K-Means clustering engine for automated segmentation. RFM (Recency, Frequency, Monetary) scoring pipeline. ML-based churn prediction with 87% accuracy. Interactive Django analytics dashboard.
+Impact Metrics: 500K+ transactions processed, 87% model accuracy, 8.9M rupees revenue insights.
+GitHub: https://github.com/devashish588/Customer_Segmentation_System
+
+PROJECT 5: AIRBNB DATA ANALYSIS
+Category: Data Science
+Description: Built a Random Forest price predictor achieving R-squared of 0.78. Performed EDA on 50K+ listings and designed an ETL pipeline for datasets up to 100MB.
+Technologies: Python, Random Forest, EDA, ETL
+GitHub: https://github.com/devashish588/Airbnb_Analysis
+
+PROJECT 6: PREDICTIVE MAINTENANCE SYSTEM
+Category: Machine Learning
+Description: NASA turbofan engine failure prediction system using sensor data. Random Forest model for proactive maintenance forecasting, reducing downtime by 15%.
+Technologies: Python, Scikit-Learn, Pandas, Streamlit
+GitHub: https://github.com/devashish588/Predictive_Maintenance_using-Sensor-Data
+
+PROJECT 7: BIG DATA ANALYSIS — HADOOP
+Category: Data Engineering
+Description: Processed 5GB+ datasets using HDFS and MapReduce. Queried structured data with Hive and visualized KPIs in Tableau for business intelligence.
+Technologies: Hadoop, Python, Hive, Tableau
+GitHub: https://github.com/devashish588/hadoop-big-data-analysis
+
+PROJECT 8: TWITTER SENTIMENT ANALYSIS
+Category: Machine Learning
+Description: Sentiment analysis ML pipeline on Twitter data with text preprocessing, feature engineering, and model optimization for emotion detection.
+Technologies: Python, Scikit-learn, NLTK, Pandas
+GitHub: https://github.com/devashish588/Twitter-sentiment-analysis
+
+PROJECT 9: RFID ATTENDANCE SYSTEM
+Category: IoT Development
+Description: Real-time IoT attendance system using Arduino and RFID technology with database integration for automated record-keeping.
+Technologies: Arduino, C++, RFID, MySQL
+GitHub: https://github.com/devashish588/Automated-Attendance-System-Using-RFID
+
+PROJECT 10: SMART HOME IOT SYSTEM
+Category: IoT Development
+Description: Integrated smart home system using ESP32 with mobile app for remote monitoring and control of lighting, temperature, and security.
+Technologies: ESP32, Arduino, React Native, Firebase
+GitHub: https://github.com/devashish588/smart-home-iot

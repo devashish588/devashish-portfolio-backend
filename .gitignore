@@ -1,0 +1,16 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+.Python
+venv/
+env/
+*.egg-info/
+dist/
+build/
+.eggs/
+*.log
+
+# Note: DO include chroma_db/ in git for Render deployment
+# If you want to exclude it, uncomment the line below:
+# chroma_db/
