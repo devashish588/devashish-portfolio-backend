@@ -398,6 +398,12 @@ async def health_check():
         "model": ACTIVE_MODEL,
     }
 
+@app.get("/health")
+async def health():
+    # Lightweight, no LLM/RAG/Chroma, no auth, no secrets, no expensive work
+    # Suitable for Render and UptimeRobot every 5 minutes
+    return {"status": "healthy"}
+
 @app.post("/chat", response_model=ChatResponse)
 async def chat(request: ChatRequest, raw_request: Request):
     # ── Phase 4 detailed latency breakdown + Phase 4.6 failover + Phase 6 rate limit ──
