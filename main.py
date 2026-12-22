@@ -31,8 +31,6 @@ from langchain_core.runnables import RunnablePassthrough
 import uuid
 import pathlib
 LOG_FILE = pathlib.Path(__file__).parent / "diagnostics.log"
-# Also mirror to the antigravity task log so existing test_phase1 LOG_PATH keeps working
-ANTIGRAVITY_LOG = pathlib.Path(r"C:\Users\hp\.gemini\antigravity-ide\brain\a2593e4d-1f94-4c5d-b0dd-44b5ab4f3878\.system_generated\tasks\task-70.log")
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
 diag_logger = logging.getLogger("chatbot.diagnostics")
 # Ensure diagnostics.log handler (always flush)
@@ -43,16 +41,6 @@ try:
     diag_logger.addHandler(fh)
 except Exception:
     pass
-# Also ensure antigravity log gets CHAT lines even under --reload child isolation
-try:
-    if ANTIGRAVITY_LOG.parent.exists():
-        ag_fh = logging.FileHandler(ANTIGRAVITY_LOG, encoding="utf-8")
-        ag_fh.setLevel(logging.INFO)
-        ag_fh.setFormatter(logging.Formatter("%(asctime)s %(levelname)s %(message)s"))
-        diag_logger.addHandler(ag_fh)
-except Exception:
-    pass
-
 # Load environment variables
 load_dotenv()
 
@@ -147,7 +135,7 @@ retriever = vectorstore.as_retriever(
 try:
     _kb_col = vectorstore._collection
     _kb_count = _kb_col.count()
-    _kb_peek = _kb_col.peek(limit=37)
+    _kb_peek = _kb_col.peek(limit=_kb_count)
     _kb_hash = hashlib.md5("".join(sorted(_kb_peek["ids"])).encode()).hexdigest()[:8]
     KB_VERSION = f"{_kb_count}_{_kb_hash}"
 except Exception:
@@ -303,6 +291,7 @@ app = FastAPI(
 origins = [
     "http://localhost:3000",
     "https://devashish-bose.netlify.app",
+    "https://devashishportfolio-steel.vercel.app",
 ]
 app.add_middleware(
     CORSMiddleware,

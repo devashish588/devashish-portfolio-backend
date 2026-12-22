@@ -31,7 +31,7 @@ DATA_DIR = "./data"
 CHROMA_DIR = "./chroma_db"
 # Phase 2: section-aware chunking (see experiment_chunking.py)
 # - Background: one chunk per section (ABOUT, IOT TRANSITION, CURRENT FOCUS, etc.)
-# - Projects: one chunk per project (PROJECT 1..10), split further only if >900 chars
+# - Projects: one chunk per project (PROJECT 1..N), split further only if >900 chars
 # - Resume: one chunk per major heading (SUMMARY, EDUCATION, each internship, SKILLS, etc.)
 # Larger semantic units replace blind 400/50, header-only eliminated.
 CHUNK_SIZE = 600  # fallback for oversized sections
@@ -364,7 +364,7 @@ def main():
         client = chromadb.PersistentClient(path=CHROMA_DIR)
         col = client.get_collection("langchain")
         count = col.count()
-        peek = col.peek(limit=37)
+        peek = col.peek(limit=count)
         # Check every chunk has content/metadata
         empty_after = sum(1 for d in peek["documents"] if not d.strip())
         missing_meta = sum(1 for m in peek["metadatas"] if not m.get("source") or not m.get("section"))

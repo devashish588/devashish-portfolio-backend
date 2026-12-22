@@ -2,6 +2,11 @@ DEVASHISH BOSE — PROJECTS
 
 Devashish has built production-grade systems spanning AI engineering, full-stack development, and data science — each solving real-world problems with scalable architecture. He builds end-to-end, from role-based platforms and RAG pipelines to autonomous multi-agent systems.
 
+All 14 projects Devashish has built:
+- Featured: Taskerzzz (live collaboration platform), Applyr (5-agent AI job agent), Logic Looper (live puzzle platform), AI Document Search (RAG), HybridRAG (dense + BM25 retrieval), Customer Segmentation System.
+- Data and ML: Airbnb Data Analysis, Predictive Maintenance, Hadoop Big Data Analysis, Twitter Sentiment Analysis, Power BI Data Visualization Dashboard.
+- Web and IoT: Full Stack Web Application, RFID Attendance System, Smart Home IoT System.
+
 PROJECT 1: APPLYR — AI JOB APPLICATION AGENT (2026)
 Category: AI Engineering / Multi-Agent Systems
 Description: Applyr is a 5-agent autonomous job application pipeline built using LangGraph with Groq and Llama-4. It automates the entire job application process end-to-end — from job search to cold email drafting.
@@ -73,3 +78,33 @@ Category: IoT Development
 Description: Integrated smart home system using ESP32 with mobile app for remote monitoring and control of lighting, temperature, and security.
 Technologies: ESP32, Arduino, React Native, Firebase
 GitHub: https://github.com/devashish588/smart-home-iot
+
+PROJECT 11: LOGIC LOOPER — DAILY PUZZLE PLATFORM
+Category: Full Stack Development
+Description: A production-grade daily puzzle platform designed for developers to sharpen problem-solving skills. Features a GitHub-style activity heatmap, an achievement system, and a scalable offline-first architecture with real-time progress synchronization.
+Architecture Highlights: React SPA with component-driven state management. PostgreSQL + IndexedDB offline-first sync engine. RESTful API with JWT authentication flow. SVG-based GitHub-style activity heatmap renderer.
+Engineering Challenges: Designing bidirectional sync between IndexedDB and PostgreSQL. Building a performant SVG heatmap rendering 365 days of data. Implementing a scalable achievement and progress tracking system.
+Impact Metrics: 100+ daily puzzles, real-time progress sync, offline-first architecture.
+Technologies: React, Node.js, PostgreSQL, IndexedDB, REST APIs, JWT
+GitHub: https://github.com/devashish588/Logic_looper
+Live Demo: https://logic-looper-nine.vercel.app/
+
+PROJECT 12: HYBRIDRAG — HYBRID RETRIEVAL DOCUMENT SEARCH
+Category: RAG / AI Engineering
+Description: A production-oriented RAG document search system that combines dense semantic retrieval with BM25 lexical retrieval, merged using Reciprocal Rank Fusion (RRF). FastAPI backend, ChromaDB, FastEmbed embeddings, and a modern Next.js/React frontend.
+Architecture Highlights: Section-aware document ingestion and chunking. Dense vector retrieval with FastEmbed + ChromaDB. BM25 lexical retrieval for exact-term matching. Reciprocal Rank Fusion to combine both result lists.
+Engineering Challenges: Improving retrieval quality for both semantic and exact-term queries. Keeping knowledge-base chunks deterministic and metadata-rich. Validating retrieval quality and grounded / out-of-domain behaviour.
+Impact Metrics: 37 knowledge-base chunks, 100% Recall@4, 0% zero-result rate at k=4.
+Technologies: Python, FastAPI, LangChain, ChromaDB, FastEmbed, BM25, Reciprocal Rank Fusion, Next.js, React
+
+PROJECT 13: DATA VISUALIZATION DASHBOARD
+Category: Data Analytics
+Description: Interactive Power BI dashboards built for PwC's virtual internship, displaying key performance indicators and business insights.
+Technologies: Power BI, Excel, DAX, SQL
+GitHub: https://github.com/devashish588/Sales-Trend-Analysis-SQL
+
+PROJECT 14: FULL STACK WEB APPLICATION
+Category: Web Development
+Description: Dynamic responsive websites with user authentication, content management, and comprehensive backend support.
+Technologies: HTML, CSS, JavaScript, Node.js
+GitHub: https://github.com/devashish588/fullstack-web-app
