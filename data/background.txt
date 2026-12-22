@@ -1,49 +1,50 @@
 DEVASHISH BOSE — BACKGROUND AND PERSONAL DETAILS
 
 ABOUT DEVASHISH:
-Devashish Bose is a Software Developer and Full Stack Engineer based in India. He is a B.Tech student in Internet of Things at Madhav Institute of Technology and Science (MITS), Gwalior, graduating in 2026 with a CGPA of 7.5. His experience has progressed from data analysis to production web platforms to LLM post-training — pairing hands-on system-building with model evaluation and improvement.
+Devashish Bose is an AI/LLM Engineer and Python backend developer based in India, working remotely. He is finishing a B.Tech in Internet of Things at Madhav Institute of Technology and Science (MITS), Gwalior (Nov 2022 – Aug 2026) with a CGPA of 7.44, and his recent semesters were 8.13, 8.36 and 8.41. He builds Python backends for LLM apps: hybrid RAG, LangGraph agents, OCR pipelines, concurrency-safe APIs, and RLHF/SFT evaluation.
 
 THE IOT TO AI TRANSITION:
-Devashish started his engineering journey in IoT (Internet of Things), working with microcontrollers, sensors, and embedded systems like Arduino and ESP32. He built projects like an RFID Attendance System and a Smart Home IoT System. Over time, he recognized the growing impact of artificial intelligence and large language models. He made a deliberate pivot from hardware-focused IoT to AI engineering and full-stack development. This transition was driven by his curiosity about how AI can solve real-world problems at scale. Today, he specializes in building end-to-end systems — from role-based platforms and RAG pipelines to autonomous multi-agent systems with LangGraph.
+Devashish started his engineering journey in IoT (Internet of Things), working with microcontrollers, sensors, and embedded systems like Arduino and ESP32. He built projects like an RFID Attendance System and a Smart Home IoT System. He then made a deliberate pivot from hardware-focused IoT to AI engineering and backend development, driven by curiosity about how AI can solve real-world problems at scale. Today he focuses on LLM applications — retrieval, agents, evaluation, and the Python backends that run them.
 
 CURRENT FOCUS:
-Devashish is currently focused on AI engineering and multi-agent systems. His most recent project, Applyr, is a 5-agent autonomous LangGraph pipeline that automates job applications end-to-end. He has also built RAG pipelines, role-based collaboration platforms, and customer analytics systems. He combines strong full-stack skills (React, Node.js, FastAPI, PostgreSQL) with AI/ML expertise (LangChain, LangGraph, RLHF, SFT, HuggingFace).
+Devashish is currently an AI SDE Intern at MedaVida and an AI Research and Implementation Intern at Praroh Foundation (both since November 2026). His recent work includes a hybrid RAG search engine that lifted Recall@1 from 0.78 to 0.90, Applyr (a LangGraph multi-agent job application system with 1,000+ pytest tests), a document processing and OCR platform, and SlotZero, an appointment booking platform built at the MedaVida hackathon.
 
 WORK EXPERIENCE SUMMARY:
-Devashish has three professional internship experiences:
-1. At Ethara AI, he evaluated 100+ LLM prompts daily across RLHF and SFT pipelines, diagnosing failure modes in instruction-following and hallucination.
-2. At Bluestock Fintech, he shipped Taskerzzz — a full-stack role-based platform with JWT auth, RBAC, and production deployment on Railway.
-3. At Elevate Labs, he processed datasets with Python and built Power BI dashboards, recognized as Best Performer.
+Devashish has five internship experiences:
+1. MedaVida — AI SDE Intern (Nov 2026 – present): works on a Django + React healthcare platform, researched payment-gateway integration, and resolves Jira tickets with Claude Code through code review and QA.
+2. Praroh Foundation — AI Research and Implementation Intern (Nov 2026 – present): evaluates Dear MiTaWa, an AI mentor for Grades 9–12 and first-year students.
+3. Ethara AI — LLM Post-Trainer Intern (Feb 2026 – Jun 2026): evaluated 100+ LLM outputs daily for RLHF/SFT.
+4. Bluestock Fintech — Full Stack Developer Intern (Jan 2026 – Mar 2026): built Taskerzzz features with React, Node.js/Express, PostgreSQL and Prisma.
+5. Elevate Labs — Data Analyst Intern (Jul 2025 – Oct 2025): Python analysis and Power BI dashboards, named Best Performer.
 
 APPROACH TO ENGINEERING:
-Devashish builds end-to-end with a consistent focus on measurable, production-ready results. Every system he builds is designed for real users, with a focus on scalable architecture, clean code, and measurable impact. Whether it is a RAG pipeline, a multi-agent system, or a React application, he cares about the craft as much as the outcome.
+Devashish builds end-to-end with a focus on measurable, production-ready results. He measures retrieval quality with Recall@k, MRR and NDCG instead of eyeballing it, backs systems with automated tests, and designs for failure — LLM provider fallback, abstaining on weak evidence, and concurrency-safe transactions.
 
 CERTIFICATIONS AND CREDENTIALS:
-Devashish holds three recent certifications from 2026:
-- Oracle Agentic AI Foundations Associate from Oracle University
-- AWS Cloud Practitioner Essentials from AWS Skill Builder
-- GitHub Foundations Certification from GitHub Education
+Devashish holds two certifications from 2026:
+- Oracle Agentic AI Foundations Associate (June 2026)
+- GitHub Foundations (June 2026)
 
 LEADERSHIP AND EXTRACURRICULARS:
 Devashish brings leadership experience as Social Media Head of the Science Club at MITS. He also has discipline from competitive football — traits that shape how he collaborates, ships, and iterates on products.
 
 LOCATION AND AVAILABILITY:
-Devashish is based in India and is open to relocation. He is currently available for full-time roles as a Software Developer, AI Engineer, or Full Stack Developer.
+Devashish is based in India and works remotely. Right now (since November 2026) he works as an AI SDE Intern at MedaVida and as an AI Research and Implementation Intern at Praroh Foundation. His earlier internships at Ethara AI, Bluestock Fintech and Elevate Labs have ended. He is open to AI/LLM engineering, Python backend, and software engineering roles.
 
 CONTACT INFORMATION:
 Email: bosedevashish7@gmail.com
-Phone: (+91) 910264397
+Phone: (+91) 9109264397
 GitHub: https://github.com/devashish588
-LinkedIn: https://linkedin.com/in/devashish-bose
-Portfolio: https://devashishbose.netlify.app
+LinkedIn: https://linkedin.com/in/devashish-bose-bb044223a
+Portfolio: https://devashishportfolio-steel.vercel.app
 
 HOW TO REACH DEVASHISH:
 If you want to discuss a project, collaboration, job opportunity, or just want to talk about technology, you can reach Devashish directly at bosedevashish7@gmail.com or connect with him on LinkedIn.
 
 WHAT MAKES DEVASHISH UNIQUE:
-1. He has progressed from data analysis to production web platforms to LLM post-training at Ethara AI — a clear upward trajectory.
-2. He builds autonomous multi-agent systems using LangGraph with Groq/Llama-4, not just simple chatbots.
-3. He has shipped production deployments — Taskerzzz is live at taskerzzz-production.up.railway.app.
-4. He has evaluated 100+ LLM prompts daily in RLHF/SFT pipelines at a professional AI company.
-5. He holds certifications from Oracle (Agentic AI), AWS (Cloud Practitioner), and GitHub (Foundations).
-6. His IoT background gives him unique perspective on hardware-software integration and embedded systems.
+1. He measures what he builds: hybrid retrieval plus reranking lifted Recall@1 from 0.78 to 0.90 and NDCG@5 from 0.76 to 0.94 on a 50-question golden set.
+2. He builds multi-agent systems with LangGraph and an LLM gateway (Groq, OpenRouter, Gemini) with retries and automatic fallback.
+3. He writes tested, concurrency-safe backends — 1,000+ pytest tests in Applyr, and double-booking prevention with SQLite BEGIN IMMEDIATE transactions and idempotency keys in SlotZero.
+4. He has professional LLM post-training experience, evaluating 100+ LLM outputs daily for RLHF/SFT at Ethara AI.
+5. He has shipped production deployments — Taskerzzz is live at taskerzzz-production.up.railway.app.
+6. His IoT background gives him a hardware-software perspective on systems.

@@ -212,7 +212,7 @@ if PRIMARY_PROVIDER == "openrouter":
         temperature=0.3,
         max_tokens=384,
         default_headers={
-            "HTTP-Referer": "https://devashish-bose.netlify.app",
+            "HTTP-Referer": "https://devashishportfolio-steel.vercel.app",
             "X-Title": "Devashish Portfolio Chatbot",
         },
     )
@@ -239,7 +239,7 @@ try:
             temperature=0.3,
             max_tokens=384,
             default_headers={
-                "HTTP-Referer": "https://devashish-bose.netlify.app",
+                "HTTP-Referer": "https://devashishportfolio-steel.vercel.app",
                 "X-Title": "Devashish Portfolio Chatbot (failover)",
             },
         )

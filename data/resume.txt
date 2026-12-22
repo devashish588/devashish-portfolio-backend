@@ -1,53 +1,56 @@
 DEVASHISH BOSE — RESUME
 
 Name: Devashish Bose
-Title: Software Developer | Full Stack Engineer | Python | JavaScript | React | Node.js
+Title: AI/LLM Engineer | Python Backend | RAG | LLM Agents | LLM Evaluation
 Email: bosedevashish7@gmail.com
-Phone: (+91) 910264397
-Location: India, Open to Relocation
+Phone: (+91) 9109264397
+Location: India (Remote)
+Current roles: AI SDE Intern at MedaVida; AI Research and Implementation Intern at Praroh Foundation (both since November 2026)
+Certifications: Oracle Agentic AI Foundations Associate (June 2026), GitHub Foundations (June 2026)
 GitHub: https://github.com/devashish588
-LinkedIn: https://linkedin.com/in/devashish-bose
-Portfolio: https://devashishbose.netlify.app
+LinkedIn: https://linkedin.com/in/devashish-bose-bb044223a
+Portfolio: https://devashishportfolio-steel.vercel.app
 
 PROFESSIONAL SUMMARY:
-Full-stack engineer whose experience has progressed from data analysis to production web platforms to, most recently, LLM post-training at Ethara AI — pairing hands-on system-building with model evaluation and improvement. Builds end-to-end, from role-based platforms and RAG pipelines (React, Node.js, FastAPI, PostgreSQL) to autonomous multi-agent systems, with a consistent focus on measurable, production-ready results.
+AI/LLM engineer (B.Tech 2026), currently AI SDE Intern at MedaVida, building Python backends for LLM apps: hybrid RAG (Recall@1 0.78 to 0.90), LangGraph agents, OCR pipelines, concurrency-safe APIs, and RLHF/SFT evaluation.
 
 EDUCATION:
 Degree: B.Tech in Internet of Things (IoT)
 Institution: Madhav Institute of Technology and Science (MITS), Gwalior
-Duration: 2022 — 2026
-CGPA: 7.5
+Duration: November 2022 – August 2026
+CGPA: 7.44 (recent semesters: 8.13, 8.36, 8.41)
 
 WORK EXPERIENCE:
 
-1. Ethara AI — LLM Post-Training Intern (March 2026 – May 2026, Remote)
-Type: AI Engineering / LLM Post-Training
-- Evaluated 100+ LLM prompts daily across RLHF and SFT pipelines, diagnosing recurring failure modes in instruction-following, hallucination, and constraint adherence — insights that directly shaped dataset curation priorities.
-Technologies used: RLHF, SFT, LLMs, Prompt Engineering, AI Evaluation
+1. MedaVida — AI SDE Intern (November 2026 – Present, Remote)
+- Working on a healthcare platform (Django + React) with practice, supplier, credentialing and admin portals.
+- Researched payment-gateway integration and authored the team briefing: US vs. India gateways, tokenized card handling, webhook confirmation, and a staged rollout plan.
+- Resolving Jira tickets via Claude Code, with PRs moving through code review and QA on staging to production.
 
-2. Bluestock Fintech — Full Stack Developer Intern (January 2026 – March 2026, Remote)
-Type: Full Stack Development
-- Shipped Taskerzz end-to-end — JWT authentication, RBAC for Admin/Tasker separation, task assignment, deadline tracking, and an overdue-monitoring dashboard — deployed live at taskerzzz-production.up.railway.app.
-Technologies used: React, Vite, Tailwind CSS, Node.js, Express.js, PostgreSQL, Prisma, JWT
+2. Praroh Foundation — AI Research and Implementation Intern (November 2026 – Present, Remote)
+- Working on Dear MiTaWa, an AI mentor helping Grades 9–12 and first-year students reason through textbooks.
+- On the AI/LLM Model & Training track: evaluating the prototype against its design principles (textbook-grounded answers, built-in safety, guiding questions over direct answers) and defining student problem statements.
 
-3. Elevate Labs — Data Analyst Intern (June 2025 – July 2025, Remote)
-Type: Data Analytics
-- Processed large-scale datasets with Python (Pandas, NumPy) to extract actionable business insights and built Power BI dashboards for stakeholder KPI tracking — recognized as Best Performer of the internship cohort.
-Technologies used: Python, Pandas, NumPy, Power BI, SQL, Excel, Data Visualization
+3. Ethara AI — LLM Post-Trainer Intern (February 2026 – June 2026, Remote)
+- Evaluated 100+ LLM outputs daily for RLHF/SFT, flagging hallucinations and instruction-following failures.
+- Wrote and refined prompts and annotated model responses to build post-training data.
+
+4. Bluestock Fintech — Full Stack Developer Intern (January 2026 – March 2026, Remote)
+- Built Taskerzzz features with React, Node.js/Express, PostgreSQL, and Prisma: JWT auth, role-based permissions, task/deadline workflows, dashboards; integrated APIs, debugged issues, supported deployment.
+
+5. Elevate Labs — Data Analyst Intern (July 2025 – October 2025, Remote)
+- Cleaned and analyzed data with Python (Pandas, NumPy); built Power BI KPI dashboards. Named Best Performer.
 
 TECHNICAL SKILLS:
-
-Languages: Python, JavaScript (ES6+), SQL, C++, Bash, R
-Frontend: React, Vite, Tailwind CSS, HTML5, CSS3, Bootstrap
-Backend & APIs: Node.js, FastAPI, Flask, Django, Express.js, REST APIs
-Databases: PostgreSQL, MySQL, MongoDB, ChromaDB, FAISS
-AI/ML & LLM: LangChain, LangGraph, HuggingFace, RAG, RLHF/SFT, Pandas, NumPy, Scikit-Learn
-DevOps & Tools: Git, Docker, Railway, Vercel, Netlify, Streamlit, Jupyter
+Languages & Data: Python, SQL, JavaScript, TypeScript, PostgreSQL, SQLite, ChromaDB, Pandas, NumPy, Power BI
+LLM & Agents: RAG, Embeddings, Vector Search, Hybrid Retrieval (BM25, RRF), Reranking, LangChain, LangGraph
+LLM Evaluation: RLHF/SFT, Prompt Engineering, Hallucination Analysis, Recall@k, MRR, NDCG
+Backend & Web: FastAPI, Flask, Node.js, Express.js, REST APIs, SSE, JWT, Pydantic, SQLAlchemy, Prisma, React
+ML, Testing & DevOps: Scikit-Learn, OpenCV, Tesseract OCR, pytest, GitHub Actions, Docker, Prometheus, Git
 
 CERTIFICATIONS:
-- Oracle Agentic AI Foundations Associate — Oracle University (June 2026)
-- AWS Cloud Practitioner Essentials — AWS Skill Builder (June 2026)
-- GitHub Foundations Certification — GitHub Education (June 2026)
+- Oracle Agentic AI Foundations Associate (June 2026)
+- GitHub Foundations (June 2026)
 
 CONTACT INFORMATION:
-If you want to reach Devashish directly, email him at bosedevashish7@gmail.com or connect on LinkedIn at linkedin.com/in/devashish-bose. He is open to relocation and available for full-time roles.
+If you want to reach Devashish directly, email him at bosedevashish7@gmail.com or connect on LinkedIn at linkedin.com/in/devashish-bose-bb044223a. He works remotely from India.

@@ -215,7 +215,7 @@ def check_experience_consistency():
     bg = (DATA_DIR / "background.txt").read_text(encoding="utf-8") if (DATA_DIR / "background.txt").exists() else ""
     rs = (DATA_DIR / "resume.txt").read_text(encoding="utf-8") if (DATA_DIR / "resume.txt").exists() else ""
     # Check employers
-    employers = ["Ethara AI","Bluestock Fintech","Elevate Labs"]
+    employers = ["MedaVida","Praroh Foundation","Ethara AI","Bluestock Fintech","Elevate Labs"]
     ok=True
     for emp in employers:
         in_bg = emp in bg
@@ -229,7 +229,7 @@ def check_experience_consistency():
             print(f"  FAIL {emp} missing in both")
             ok=False
     # Check dates
-    dates = ["March 2026","January 2026","June 2025"]
+    dates = ["November 2026","February 2026","January 2026","July 2025"]
     for d in dates:
         if d in rs:
             print(f"  PASS date {d} in resume")
@@ -245,7 +245,7 @@ def check_education_consistency():
     checks = {
         "MITS": ("MITS" in bg and "MITS" in rs),
         "B.Tech IoT": ("B.Tech" in bg and "B.Tech" in rs),
-        "CGPA 7.5": ("7.5" in rs and "7.5" in bg),
+        "CGPA 7.44": ("7.44" in rs and "7.44" in bg),
         "2026": ("2026" in bg and "2026" in rs),
     }
     ok=True

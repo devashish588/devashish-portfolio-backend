@@ -4,7 +4,7 @@ A production-oriented RAG chatbot that answers questions about Devashish Bose us
 
 ## Overview
 
-This is the backend API for [Devashish Bose's portfolio chatbot](https://devashish-bose.netlify.app). It retrieves relevant context from a 37-chunk knowledge base using semantic search, then generates grounded responses via LLM with Server-Sent Events (SSE) streaming.
+This is the backend API for [Devashish Bose's portfolio chatbot](https://devashishportfolio-steel.vercel.app). It retrieves relevant context from a 41-chunk knowledge base using semantic search, then generates grounded responses via LLM with Server-Sent Events (SSE) streaming.
 
 Key capabilities:
 - **RAG pipeline** with section-aware chunking and deterministic document IDs
@@ -16,7 +16,7 @@ Key capabilities:
 ## Architecture
 
 ```
-Next.js Frontend (Netlify)
+Next.js Frontend (Vercel)
         ↓
 FastAPI Backend (Render)
         ↓
@@ -24,7 +24,7 @@ Input Validation + Rate Limiting
         ↓
 ChromaDB Retrieval (k=4)
         ↓
-Relevant Context (37 chunks, FastEmbed)
+Relevant Context (41 chunks, FastEmbed)
         ↓
 Primary LLM (Groq)
         ↓
@@ -50,7 +50,7 @@ Frontend
 
 ### Frontend (separate repository)
 - Next.js, React, TypeScript, Tailwind CSS
-- Deployed on Netlify
+- Deployed on Vercel
 
 ## Knowledge Base
 
@@ -59,16 +59,16 @@ Source files in `data/`:
 | File | Description |
 |------|-------------|
 | `data/background.txt` | About Devashish, career transition, certifications, leadership |
-| `data/projects.txt` | 10 projects with descriptions, tech stacks, architecture |
+| `data/projects.txt` | Overview + 15 projects with descriptions, tech stacks, architecture |
 | `data/resume.txt` | Professional summary, education, work experience, skills |
 
-The ingestion pipeline (`ingest.py`) uses section-aware chunking to produce **37 semantic chunks** with:
+The ingestion pipeline (`ingest.py`) uses section-aware chunking to produce **41 semantic chunks** with:
 - Deterministic IDs (content hash + source + section)
 - Rich metadata (source, section, topic, project name)
 - No empty or header-only chunks
 - FastEmbed `BAAI/bge-small-en-v1.5` embeddings (384-dim ONNX)
 
-Current knowledge base version: `37_e6f7a482`
+Current knowledge base version: `41_e16b7902`
 
 ## API Endpoints
 
@@ -209,7 +209,7 @@ Set these in the Render dashboard (Environment → Environment Variables):
 | Feature | Implementation |
 |---------|---------------|
 | **Secret protection** | `.env` gitignored, no secrets in source code |
-| **CORS** | Restricted to `localhost:3000` and `devashish-bose.netlify.app` |
+| **CORS** | Restricted to `localhost:3000`, `devashishportfolio-steel.vercel.app`, and the legacy `devashish-bose.netlify.app` |
 | **Rate limiting** | In-memory, configurable requests per window |
 | **Input validation** | Pydantic validators + explicit length checks |
 | **Request-size protection** | 16KB body size limit via Starlette middleware |
@@ -228,7 +228,7 @@ Validated approximate measurements (not guaranteed production SLAs):
 | Zero-relevant@4 | 0% |
 | Typical Groq response | ~640–700ms |
 | TTFB (streaming) | ~238–250ms |
-| Knowledge base | 37 chunks, KB `37_e6f7a482` |
+| Knowledge base | 41 chunks, KB `41_e16b7902` |
 
 ## Project Structure
 
@@ -236,7 +236,7 @@ Validated approximate measurements (not guaranteed production SLAs):
 devashish-portfolio-backend/
 ├── data/                          # Knowledge base source files
 │   ├── background.txt             # About, career, certifications
-│   ├── projects.txt               # 10 projects with details
+│   ├── projects.txt               # Overview + 15 projects
 │   └── resume.txt                 # Professional resume
 ├── chroma_db/                     # Pre-built ChromaDB vector store (tracked)
 ├── main.py                        # FastAPI server — RAG pipeline, endpoints, security
