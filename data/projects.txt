@@ -12,10 +12,10 @@ Category: Full Stack Development
 Description: Taskerzzz is a full-stack role-based collaboration platform with Admin/Tasker separation, built with a production-grade architecture. Features JWT authentication, RBAC (Role-Based Access Control), CRUD APIs for project/task management, deadline tracking, and overdue monitoring.
 Tech Stack: React, Vite, Tailwind CSS, Node.js, Express.js, PostgreSQL, Prisma ORM, JWT
 Architecture Highlights: Built a full-stack role-based collaboration platform with Admin/Tasker separation. Implemented JWT auth with RBAC for secure role-based access. Designed CRUD APIs for project and task management. Built deadline tracking and overdue monitoring features. Designed a normalized PostgreSQL schema using Prisma ORM for users, projects, and tasks. Created a centralized dashboard with real-time productivity visibility.
-Impact: Deployed live at taskerzzz-production.up.railway.app with production-grade authentication and role-based access control.
+Impact: Production-grade authentication and role-based access control; it was deployed on Railway (the live demo is currently offline).
 Technologies: React, Vite, Tailwind CSS, Node.js, Express.js, PostgreSQL, Prisma, JWT
 GitHub: https://github.com/devashish588/Taskerzzz
-Live Demo: https://taskerzzz-production.up.railway.app/
+Live Demo: currently offline (being redeployed)
 
 PROJECT 2: APPLYR — AI JOB APPLICATION AGENT (2026)
 Category: AI Engineering / Multi-Agent Systems
@@ -31,7 +31,7 @@ Description: A hybrid retrieval document search engine that fuses dense vector s
 Tech Stack: FastAPI, LangChain, ChromaDB, BM25, Reciprocal Rank Fusion, Cross-Encoder Reranking, Docker
 Architecture Highlights: Hybrid dense + BM25 retrieval with weighted RRF. Cross-encoder reranking. Citation verification using embedding and lexical overlap, with confidence scoring that abstains on weak evidence. A retrieval evaluation harness (Recall@k, MRR, NDCG) on a 50-question golden set.
 Impact Metrics: Compared with dense-only search, hybrid retrieval plus reranking lifted Recall@1 from 0.78 to 0.90 and NDCG@5 from 0.76 to 0.94.
-GitHub: https://github.com/devashish588/AI_Document_Search
+GitHub: https://github.com/devashish588/RAG-Doc-Search
 
 PROJECT 4: DOCUMENT PROCESSING & OCR PLATFORM (2026)
 Category: AI / Backend Engineering
@@ -39,6 +39,7 @@ Description: An OCR pipeline that turns scanned documents into structured, searc
 Tech Stack: FastAPI, OpenCV, Tesseract, EasyOCR, Scikit-Learn, Alembic, Docker
 Architecture Highlights: OpenCV preprocessing with swappable Tesseract/EasyOCR engines, scikit-learn document classification, regex field extraction with per-field confidence, validation flags, and TF-IDF search. Exposes 13 REST endpoints with JWT auth, audit logging, and Alembic migrations.
 Impact: 13 REST endpoints, 19 pytest tests running in CI.
+GitHub: https://github.com/devashish588/Enterprise-Document-Processing-OCR-Platform
 
 PROJECT 5: SLOTZERO — APPOINTMENT BOOKING PLATFORM (2026)
 Category: Backend Engineering
@@ -46,6 +47,8 @@ Description: An end-to-end appointment booking MVP built at the MedaVida hackath
 Tech Stack: FastAPI, SQLite, Jinja2, pytest
 Architecture Highlights: Times stored in UTC with DST-safe IANA timezone conversion. Double bookings prevented by revalidating slots inside SQLite BEGIN IMMEDIATE transactions with idempotency keys.
 Impact: Zero double bookings under concurrent requests, 63 pytest tests.
+GitHub: https://github.com/devashish588/SlotZero
+Live Demo: https://slot-zero-pied.vercel.app/
 
 PROJECT 6: LOGIC LOOPER — DAILY PUZZLE PLATFORM
 Category: Full Stack Development
@@ -81,7 +84,7 @@ PROJECT 10: BIG DATA ANALYSIS — HADOOP
 Category: Data Engineering
 Description: Processed 5GB+ datasets using HDFS and MapReduce. Queried structured data with Hive and visualized KPIs in Tableau for business intelligence.
 Technologies: Hadoop, Python, Hive, Tableau
-GitHub: https://github.com/devashish588/hadoop-big-data-analysis
+Code: not in a public repository; available on request (bosedevashish7@gmail.com)
 
 PROJECT 11: TWITTER SENTIMENT ANALYSIS
 Category: Machine Learning
@@ -99,7 +102,7 @@ PROJECT 13: FULL STACK WEB APPLICATION
 Category: Web Development
 Description: Dynamic responsive websites with user authentication, content management, and comprehensive backend support.
 Technologies: HTML, CSS, JavaScript, Node.js
-GitHub: https://github.com/devashish588/fullstack-web-app
+Code: not in a public repository; available on request (bosedevashish7@gmail.com)
 
 PROJECT 14: RFID ATTENDANCE SYSTEM
 Category: IoT Development
@@ -111,4 +114,4 @@ PROJECT 15: SMART HOME IOT SYSTEM
 Category: IoT Development
 Description: Integrated smart home system using ESP32 with mobile app for remote monitoring and control of lighting, temperature, and security.
 Technologies: ESP32, Arduino, React Native, Firebase
-GitHub: https://github.com/devashish588/smart-home-iot
+Code: not in a public repository; available on request (bosedevashish7@gmail.com)

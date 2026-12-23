@@ -46,5 +46,5 @@ WHAT MAKES DEVASHISH UNIQUE:
 2. He builds multi-agent systems with LangGraph and an LLM gateway (Groq, OpenRouter, Gemini) with retries and automatic fallback.
 3. He writes tested, concurrency-safe backends — 1,000+ pytest tests in Applyr, and double-booking prevention with SQLite BEGIN IMMEDIATE transactions and idempotency keys in SlotZero.
 4. He has professional LLM post-training experience, evaluating 100+ LLM outputs daily for RLHF/SFT at Ethara AI.
-5. He has shipped production deployments — Taskerzzz is live at taskerzzz-production.up.railway.app.
+5. He has shipped production deployments — SlotZero is live at slot-zero-pied.vercel.app and Logic Looper at logic-looper-nine.vercel.app.
 6. His IoT background gives him a hardware-software perspective on systems.
