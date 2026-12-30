@@ -25,6 +25,7 @@ from langchain_core.prompts import ChatPromptTemplate
 from langchain_core.output_parsers import StrOutputParser
 from langchain_core.runnables import RunnablePassthrough
 import guardrails
+import keep_alive
 from langchain_core.documents import Document
 from keyword_search import KeywordIndex, merge as merge_hits
 
@@ -309,6 +310,7 @@ app = FastAPI(
     docs_url="/docs" if _docs_enabled else None,
     redoc_url="/redoc" if _docs_enabled else None,
     openapi_url="/openapi.json" if _docs_enabled else None,
+    lifespan=keep_alive.lifespan,  # pings /health every 10 min so Render never sleeps
 )
 
 origins = [
